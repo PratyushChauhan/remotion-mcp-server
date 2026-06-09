@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  remotion-mcp:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/data
+      - ./templates:/app/templates:ro
+    environment:
+      - REMOTION_WORKSPACE=/data/workspaces
+      - REMOTION_OUTPUT=/data/output
+      - REMOTION_MCP_PORT=3000
+    restart: unless-stopped

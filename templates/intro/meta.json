@@ -1,0 +1,20 @@
+{
+  "name": "Intro Reveal",
+  "description": "Logo + title + tagline reveal with smooth animations",
+  "params": [
+    { "name": "title", "type": "string", "required": true },
+    { "name": "subtitle", "type": "string", "required": false },
+    { "name": "tagline", "type": "string", "required": false },
+    { "name": "backgroundColor", "type": "string", "required": false },
+    { "name": "accentColor", "type": "string", "required": false },
+    { "name": "logoUrl", "type": "string", "required": false }
+  ],
+  "defaultParams": {
+    "title": "Your Title",
+    "subtitle": "",
+    "tagline": "",
+    "backgroundColor": "#0a0a0a",
+    "accentColor": "#00f2fe",
+    "logoUrl": ""
+  }
+}
